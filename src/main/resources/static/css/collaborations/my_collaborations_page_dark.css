@@ -1,0 +1,186 @@
+/* Variables Tema Oscuro */
+:root {
+    --primary-bg: #121212;
+    --secondary-bg: #1e1e1e;
+    --primary-text: #f8f9fa;
+    --secondary-text: #adb5bd;
+    --accent-color: #4cc9f0;
+    --accent-hover: #4895ef;
+    --border-color: #343a40;
+    --card-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    --subject-color: #adb5bd;
+    --owner-info-bg: #2d2d2d;
+    --empty-state-color: #6c757d;
+}
+
+/* Estilos Base */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--primary-bg);
+    color: var(--primary-text);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+.collaborations-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.collaborations-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.collaborations-header i {
+    font-size: 3rem;
+    color: var(--accent-color);
+    margin-bottom: 15px;
+}
+
+.collaborations-header h1 {
+    font-size: 2rem;
+    color: var(--primary-text);
+    margin-bottom: 10px;
+}
+
+.collaborations-header p {
+    color: var(--secondary-text);
+    font-size: 1rem;
+}
+
+.collaborations-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 25px;
+}
+
+.collaboration-card {
+    background-color: var(--secondary-bg);
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: var(--card-shadow);
+    border: 1px solid var(--border-color);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.collaboration-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.project-main-info {
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.project-name {
+    font-size: 1.4rem;
+    color: var(--primary-text);
+    margin-bottom: 5px;
+}
+
+.project-subject {
+    display: inline-block;
+    background-color: var(--owner-info-bg);
+    color: var(--subject-color);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.project-description {
+    margin-bottom: 20px;
+}
+
+.project-description p {
+    color: var(--secondary-text);
+    line-height: 1.6;
+}
+
+.project-owner-info {
+    background-color: var(--owner-info-bg);
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.owner-detail, .no-owner {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.owner-detail:last-child, .no-owner:last-child {
+    margin-bottom: 0;
+}
+
+.owner-detail i, .no-owner i {
+    color: var(--accent-color);
+    width: 20px;
+    text-align: center;
+}
+
+.details-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--accent-color);
+    color: #121212;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.details-btn:hover {
+    background-color: var(--accent-hover);
+}
+
+.empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.empty-state i {
+    font-size: 3rem;
+    color: var(--empty-state-color);
+    margin-bottom: 20px;
+}
+
+.empty-state h2 {
+    color: var(--primary-text);
+    margin-bottom: 10px;
+}
+
+.empty-state p {
+    color: var(--secondary-text);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .collaborations-list {
+        grid-template-columns: 1fr;
+    }
+
+    .collaborations-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .collaborations-container {
+        padding: 20px 15px;
+    }
+}

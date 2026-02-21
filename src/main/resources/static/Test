@@ -1,0 +1,21 @@
+Entity : Products, Customers
+Products : name, price, data, category, status, id
+Users : name, email, password, id
+UserDto : name, email, password
+ProductDto : name, price , data , category, id
+Services :
+CustomerService :
+ProductsService :
+List<Products> getAllProductsByCategory(){}
+Repositories :
+UserRepository extends JPARepository
+CustomerService extends JPARepository
+Controllers :
+ProductsController :
+@GetMapping("/ShowProductsByCategory") -> this shows user the products by category
+@PostMapping("/PickProducts") -> user shows which product he wants
+@GetMapping("/TotalSum") ->
+UserController :
+
+
+

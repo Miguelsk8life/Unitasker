@@ -1,0 +1,82 @@
+/* Estilo general del cuerpo */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Estilo del contenedor de cambio de color */
+.change-color {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo de los encabezados */
+h1 {
+    color: #B0B0B0; /* Gris suave */
+}
+
+/* Estilo del formulario */
+form {
+    margin: 10px 0;
+}
+
+/* Estilo de las etiquetas */
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #777; /* Gris más suave */
+}
+
+/* Estilo de los botones */
+button {
+    background-color: #D3D3D3; /* Gris suave */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Efecto al pasar el mouse sobre los botones */
+button:hover {
+    background-color: #C0C0C0; /* Gris más oscuro */
+}
+
+/* Estilo del select y textarea */
+select, textarea, input[type="text"] {
+    width: 100%; /* Ancho completo */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-top: 5px;
+}
+
+/* Estilo del contenedor del formulario */
+.formulario {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo para hacer el diseño responsivo */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    button {
+        width: 100%; /* Botones ocupan todo el ancho en pantallas pequeñas */
+    }
+
+    select, textarea, input[type="text"] {
+        width: calc(100% - 22px); /* Ajuste para el padding */
+    }
+}

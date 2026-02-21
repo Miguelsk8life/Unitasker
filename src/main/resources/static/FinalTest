@@ -1,0 +1,52 @@
+AutoService Backend Description:
+Project Structure
+- src/main/java/com/example/autoservice/
+  ├── controller/
+  ├── dto/
+  ├── model/
+  ├── repository/
+  └── service/
+
+Main Entities
+1. Order
+   - Fields: id, summa (double), date (LocalDate), status (String)
+   - Relationships: ManyToMany with User and Detail
+
+2. User
+   - Fields: id, name, email
+   - Relationships: ManyToMany with Order
+
+3. Detail
+   - Fields: id, name, description, price
+   - Relationships: ManyToMany with Order
+
+Main Methods
+
+OrderController
+- POST /api/orders
+  - Creates a new order
+  - Input: OrderRequestDto (summa, date, status, user IDs, detail IDs)
+  - Output: OrderResponseDto
+
+- DELETE /api/orders/{id}
+  - Deletes an order by ID
+  - No output
+
+- GET /api/orders/{id}/availability
+  - Checks if order is available
+  - Output: true/false
+
+OrderService
+- createOrder()
+  - Creates and saves a new order with users and details
+
+- deleteOrder()
+  - Deletes an order by ID
+
+- isOrderAvailable()
+  - Checks if order status is "AVAILABLE"
+
+DTOs
+- OrderRequestDto: Used for creating orders
+- OrderResponseDto: Used for returning order data
+

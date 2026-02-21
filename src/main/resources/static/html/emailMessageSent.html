@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Confirmation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href = "/static/css/others/emailMessageSent.css">
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>Thank You for Registering!</h1>
+  </div>
+
+  <div class="content">
+    <div class="icon-container">
+      <div class="icon-circle">
+        <i class="fas fa-envelope"></i>
+      </div>
+    </div>
+
+    <h2>
+      We've sent a verification email with a confirmation code.
+      Please check your inbox and follow the instructions to complete your registration.
+      If you've already received the code, click the button below to continue.
+    </h2>
+
+    <div class="btn-container">
+      <a href="http://localhost:8080/confirm" class="btn">
+        <i class="fas fa-check-circle" style="margin-right: 8px;"></i>
+        Verify Account
+      </a>
+    </div>
+
+    <p class="footer-text">
+      Didn't receive the email? Check your spam folder or
+      <a href="#" style="color: var(--primary-color); text-decoration: none;">resend code</a>
+    </p>
+  </div>
+</div>
+</body>
+</html>

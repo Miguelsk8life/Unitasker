@@ -1,0 +1,174 @@
+/* Variables Tema Oscuro */
+:root {
+    --primary-bg: #121212;
+    --secondary-bg: #1e1e1e;
+    --primary-text: #f8f9fa;
+    --secondary-text: #adb5bd;
+    --accent-color: #4cc9f0;
+    --accent-hover: #4895ef;
+    --border-color: #343a40;
+    --card-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    --task-header-bg: #2d2d2d;
+}
+
+/* Estilos Base */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--primary-bg);
+    color: var(--primary-text);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+.tasks-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.tasks-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.tasks-header i {
+    font-size: 3rem;
+    color: var(--accent-color);
+    margin-bottom: 15px;
+}
+
+.tasks-header h1 {
+    font-size: 2rem;
+    color: var(--primary-text);
+    margin-bottom: 10px;
+}
+
+.tasks-header p {
+    color: var(--secondary-text);
+    font-size: 1rem;
+}
+
+.tasks-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.task-card {
+    background-color: var(--secondary-bg);
+    border-radius: 10px;
+    box-shadow: var(--card-shadow);
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+}
+
+.task-header {
+    background-color: var(--task-header-bg);
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.task-header i {
+    color: var(--accent-color);
+    font-size: 1.2rem;
+}
+
+.task-header h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: var(--primary-text);
+}
+
+.form-group {
+    padding: 20px;
+}
+
+.form-group:not(:last-child) {
+    border-bottom: 1px solid var(--border-color);
+}
+
+.form-group label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: var(--primary-text);
+}
+
+.form-group label i {
+    color: var(--accent-color);
+    width: 20px;
+    text-align: center;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 1rem;
+    background-color: #252525;
+    color: var(--primary-text);
+    transition: all 0.3s;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(76, 201, 240, 0.3);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.save-btn {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+    padding: 14px;
+    background-color: var(--accent-color);
+    color: #121212;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.save-btn:hover {
+    background-color: var(--accent-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .tasks-list {
+        grid-template-columns: 1fr;
+    }
+
+    .tasks-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .tasks-container {
+        padding: 20px 15px;
+    }
+
+    .form-group {
+        padding: 15px;
+    }
+}
